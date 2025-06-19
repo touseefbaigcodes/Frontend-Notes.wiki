@@ -1,38 +1,53 @@
 Welcome to the Frontend-Notes wiki!
-image::https://github.com/touseefbaigcodes/Frontend-Notes?tab=readme-ov-file#frontend-notes[inline]
-### >HTML:
+>### HTML:
 Hypertext Markup Language, is a standard markup language used to create and structure/skeleton of the web pages on the internet. HTML is composed of elements and tags, where each element is represented by a tag, such as <p> for paragraphs, <a> for links, and <img> for images.
 In the context of web development, HTML forms the backbone of web pages, providing essential structure, while CSS adds styling, and JavaScript enables interactivity.
 
-**>Tags**: Defines the structure and content of a web page.
+>### Tags:
+Defines the structure and content of a web page.
 
-**>Attributes:** provide additional information about elements. For example, an <img> tag uses the src attribute to specify the image source.
-Semantic element: <header>, <footer>, <article>, <section>, aside> and <nav> provides the additional information about the structure and content of the web page enhancing both accessibility and SEO.
+>### Attributes: 
+provide additional information about elements. For example, an <img> tag uses the src attribute to specify the image source.
 
-**<!DOCTYPE html> : ** it is declaration which describes the version of the HTML that is HTML5 and ensures the browser interprets the page based on the HTML5 standards.
+>### Semantic element:
+`<header>`, `<footer>`, `<article>`, `<section>`, `<aside>` and `<nav>` provides the additional information about the structure and content of the web page enhancing both accessibility and SEO.
 
-**<html lang="en">: **is the root element of an HTML document and it has a lang attribute that sets language.
+>### `<!DOCTYPE html> `: 
+it is declaration which describes the version of the HTML that is HTML5 and ensures the browser interprets the page based on the HTML5 standards.
 
-**<head>: **section of an HTML document contains meta, link and title tags.
+>### `<html lang="en">`: 
+is the root element of an HTML document and it has a lang attribute that sets language.
 
-**<meta charset="UTF-8" />:**Mata tags describes information about the web page, such as: Its character encoding.
+>### `<head>`:
+ section of an HTML document contains meta, link and title tags.
 
-**<meta name="viewport" content="width=device-width, initial-scale=1.0">:** responsiveness on different devices, author ect.
+>### `<meta charset="UTF-8" />`:
+Mata tags describes information about the web page, such as: Its character encoding.
+
+>### `<meta name="viewport" content="width=device-width, initial-scale=1.0">`: 
+responsiveness on different devices, author ect.
 	
-**>**The **<title>** tag specifies the name of the document.
+The `<title>` tag specifies the name of the document.
 
-**>**The **<body>** tag is the main container for all visible content on the page. 
+The `<body>` tag is the main container for all visible content on the page. 
 
-**>Open Tag:** Tag consist of element name and enclosed in angle brackets such as <a>, <p>.. defines beginning of the element
+**Open Tag:** Tag consist of element name and enclosed in angle brackets such as `<a>`, `<p>`.. defines beginning of the element
 
-**>Close Tag: **specifies the end of the element </a>, </dev>..
+**Close Tag:** specifies the end of the element `</a>`, `</dev>`..
 
-**>Void/Self-closing Tag : **Does not have closing tag and content such as <img>, <br>, <input>, <hr>, <link>, <meta>.
+**Void/Self-closing Tag:** Does not have closing tag and content such as `<img>`, `<br>`, `<input>`, `<hr>`, `<link>`, `<meta>`.
 
-**>Dev tag:** The div stands for "division," is a block-level container that groups other HTML elements together to keep things organized on a webpage.
+>### Dev tag:
+The div stands for "division," is a block-level container that groups other HTML elements together to keep things organized on a webpage.
 It is not semantic because it doesn't specify the type of context in it.
 
-![image](https://github.com/user-attachments/assets/451c0f29-73a4-4c88-b8fe-2291acc91163)
+>### Inline vs Block Elements Comparison
+
+![Image](https://github.com/user-attachments/assets/e3d320f6-ddd5-4847-98d2-b305c49d96da)
+
+>### HTML List Types Comparison
+
+![Image](https://github.com/user-attachments/assets/24348a6c-4f56-4142-9217-efaf0e3f419e)
 
 Tables are used to display data in a tabular format.
 ```html
@@ -58,6 +73,8 @@ Tables are used to display data in a tabular format.
 
 Buttons are used to trigger actions.	 
 Input is used to collect data from the user.
+
+```html
 <fieldset>
       <legend>Enquery</legend>
       <form action="backent.php">
@@ -152,16 +169,23 @@ Input is used to collect data from the user.
         <div><br /></div>
       </form>
     </fieldset>
-   Whitespace: Any sequence of whitespace characters (space, line break, tab) is treated as a single space in HTML.
+    <p>This is a <i>highlighted</i> text.</p>
+    <p>This is an <em>important</em> word.</p>
+    <p>This is a normal sentence. <small>This is smaller text.</small></p>
+    <p>This is a <span style=" font-weight: bold;">highlighted</span> word.</p>
 
-Audio and Video tags:
+```
+  >### Whitespace: 
+Any sequence of whitespace characters (space, line break, tab) is treated as a single space in HTML.
+
+>###Audio and Video tags:
+```html
 <video src="small.mp4.mp4" width="300px" height="300px" controls autoplay muted loop ></video>
 <audio src="Dil_Keh_Raha_Hai_Dil_Se_(Meri_Yaad)_Video_Song__Adnan_Sami__Tera_Chehra(128k).m4a"></audio>
+```
 
 
 
-
-![inline](https://prnt.sc/54A1ky0kRq5g)
 
 
 
