@@ -1,5 +1,5 @@
 Welcome to the Frontend-Notes wiki!
-
+image::https://github.com/touseefbaigcodes/Frontend-Notes?tab=readme-ov-file#frontend-notes[inline]
 ### >HTML:
 Hypertext Markup Language, is a standard markup language used to create and structure/skeleton of the web pages on the internet. HTML is composed of elements and tags, where each element is represented by a tag, such as <p> for paragraphs, <a> for links, and <img> for images.
 In the context of web development, HTML forms the backbone of web pages, providing essential structure, while CSS adds styling, and JavaScript enables interactivity.
