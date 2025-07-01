@@ -110,6 +110,7 @@ How: It uses a flex container lets us control the layout of its child elements u
 | `align-items`      | Aligns items along the cross axis within the container.                                                  | `flex-start`, `flex-end`, `center`, `baseline`, `stretch`                         |
 | `align-content`    | Aligns lines of flex items when there is extra space on the cross axis.   
 ```html
+<div>
 .container {
   display: flex;
   ...
@@ -118,6 +119,7 @@ How: It uses a flex container lets us control the layout of its child elements u
   row-gap: 10px;
   column-gap: 20px;
 }
+</div>
 ```
 
 ![Image](https://github.com/user-attachments/assets/592ada0a-f762-4236-8c21-de6c16da19ed) ![Image](https://github.com/user-attachments/assets/d6aa24f1-880e-44e0-922a-49b37e12d56d)
