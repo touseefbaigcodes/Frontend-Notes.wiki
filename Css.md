@@ -110,7 +110,6 @@ How: It uses a flex container lets us control the layout of its child elements u
 | `align-items`      | Aligns items along the cross axis within the container.                                                  | `flex-start`, `flex-end`, `center`, `baseline`, `stretch`                         |
 | `align-content`    | Aligns lines of flex items when there is extra space on the cross axis.   
 
-![Image](https://github.com/user-attachments/assets/04745abd-2285-4828-949a-6c8ec2058150)
 2. **Item Properties**: These are set on the flex items.
 
 | Property         | Description                                                                                     | Values                                                    |
