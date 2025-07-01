@@ -109,9 +109,9 @@ How: It uses a flex container lets us control the layout of its child elements u
 | `justify-content`  | Aligns items along the main axis within the container.                                                   | `flex-start`, `flex-end`, `center`, `space-between`, `space-around`, `space-evenly` |
 | `align-items`      | Aligns items along the cross axis within the container.                                                  | `flex-start`, `flex-end`, `center`, `baseline`, `stretch`                         |
 | `align-content`    | Aligns lines of flex items when there is extra space on the cross axis.   
+
 ![Image](https://github.com/user-attachments/assets/592ada0a-f762-4236-8c21-de6c16da19ed)
 
-![Image](https://github.com/user-attachments/assets/d6aa24f1-880e-44e0-922a-49b37e12d56d)
 2. **Item Properties**: These are set on the flex items.
 
 | Property         | Description                                                                                     | Values                                                    |
@@ -122,6 +122,8 @@ How: It uses a flex container lets us control the layout of its child elements u
 | `flex-basis`     | Sets the initial main size of a flex item before any space distribution by `flex-grow` and `flex-shrink`. | `auto`, `length`, `percentage`                            |
 | `flex-grow`      | Specifies how much a flex item will grow relative to the rest of the flex items.                | Integer values, e.g., `0` (default), `1`, `2`, etc.       |
 | `flex-shrink`    | Specifies how much a flex item will shrink relative to the rest of the flex items.              | Integer values, e.g., `1` (default), `0`, etc.            |
+
+![Image](https://github.com/user-attachments/assets/d6aa24f1-880e-44e0-922a-49b37e12d56d)
 
 **Opacity** 
 
