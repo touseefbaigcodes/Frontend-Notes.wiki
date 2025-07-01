@@ -11,9 +11,12 @@ It defines how the html elements should be displayed on the screens. It controls
 ```
 >### Different Types of CSS Selectors
 1. Universal Selector: It targets every element on the page. 
-```html * {
+```html 
+<head> * {
     font-family: Arial, sans-serif;
 }
+</head>
+
 ```
 2. Element (or Type) Selector: Targets all instances of a specific element type.
 3. ID Selector: Targets a specific element based on its id attribute. 
