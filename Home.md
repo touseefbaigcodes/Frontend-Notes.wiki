@@ -1,6 +1,6 @@
 Welcome to the Frontend-Notes wiki!
 >### HTML:
-Hypertext Markup Language, is a standard markup language used to create and structure/skeleton of the web pages on the internet. HTML is composed of elements and tags, where each element is represented by a tag, such as <p> for paragraphs, <a> for links, and <img> for images.
+Hypertext Markup Language, is a standard markup language used to create and structure/skeleton of the web pages on the internet. HTML is composed of elements and tags, where each element is represented by a tag, such as `<p>` for paragraphs, `<a>` for links, and `<img>` for images.
 In the context of web development, HTML forms the backbone of web pages, providing essential structure, while CSS adds styling, and JavaScript enables interactivity.
 
 >### Tags:
@@ -11,6 +11,8 @@ provide additional information about elements. For example, an <img> tag uses th
 
 >### Semantic element:
 `<header>`, `<footer>`, `<article>`, `<section>`, `<aside>` and `<nav>` provides the additional information about the structure and content of the web page enhancing both accessibility and SEO.
+
+**How:** When a user searches for something that is present on my website, semantic elements help search engines rank my website and make it accessible to the user.
 
 >### `<!DOCTYPE html> `: 
 it is declaration which describes the version of the HTML that is HTML5 and ensures the browser interprets the page based on the HTML5 standards.
@@ -43,6 +45,9 @@ It is not semantic because it doesn't specify the type of context in it.
 
 >### Inline vs Block Elements Comparison
 
+1. Inline elements are the element that takes only as much width as their content requires and do not start on next line.
+2. Block elements take the full width available and always start on a new line.
+
 ![Image](https://github.com/user-attachments/assets/e3d320f6-ddd5-4847-98d2-b305c49d96da)
 
 >### HTML List Types Comparison
@@ -50,6 +55,10 @@ It is not semantic because it doesn't specify the type of context in it.
 ![Image](https://github.com/user-attachments/assets/24348a6c-4f56-4142-9217-efaf0e3f419e)
 
 Tables are used to display data in a tabular format.
+
+1. Buttons are used to trigger actions.	 
+2. Input is used to collect data from the user.
+
 ```html
 <table>
     <tr>
@@ -71,9 +80,7 @@ Tables are used to display data in a tabular format.
 ```
 
 
-Buttons are used to trigger actions.	 
-Input is used to collect data from the user.
-
+The `<fieldset>` tag is used to group related form elements and add a border around them.
 ```html
 <fieldset>
       <legend>Enquery</legend>
@@ -84,6 +91,7 @@ Input is used to collect data from the user.
           <input
             type="text"
             value="read only bcs we have used readonly"
+<!--We use the "name" attribute in inputs to identify the form data when it is submitted to the server.-->
             name="myname"
             id="name"
             required=""
