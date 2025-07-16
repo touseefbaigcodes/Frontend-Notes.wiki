@@ -108,7 +108,7 @@ How: It uses a flex container lets us control the layout of its child elements u
 | `flex-wrap`        | Determines whether flex items should wrap onto multiple lines when there isn’t enough space.             | `nowrap`, `wrap`, `wrap-reverse`                                                  |
 | `justify-content`  | Aligns items along the main axis within the container.                                                   | `flex-start`, `flex-end`, `center`, `space-between`, `space-around`, `space-evenly` |
 | `align-items`      | Aligns items along the cross axis within the container.                                                  | `flex-start`, `flex-end`, `center`, `baseline`, `stretch`                         |
-| `align-content`    | Aligns lines of flex items when there is extra space on the cross axis.   
+| `align-content`    | Aligns lines of flex items when there is extra space on the cross axis.   | `flex-start`, `flex-end`, `center`, `space-between`, `space-around`, `space-evenly` |
 ```html
 <div>
 .container {
@@ -128,8 +128,8 @@ How: It uses a flex container lets us control the layout of its child elements u
 
 | Property         | Description                                                                                     | Values                                                    |
 |------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
-| `flex`           | Shorthand for setting `flex-grow`, `flex-shrink`, and `flex-basis`.                             | `none`, `auto`, `<flex-grow> <flex-shrink> <flex-basis>`  |
-| `align-self`     | Allows an individual flex item to override the container’s `align-items` property.              | `auto`, `flex-start`, `flex-end`, `center`, `baseline`, `stretch` |
+| |
+| `align-self`     | Allows an individual flex item align within the flex container.              | `auto`, `flex-start`, `flex-end`, `center`, `baseline`, `stretch` |
 | `order`          | Specifies the order of the flex item within the container.                                      | Integer values, e.g., `0` (default), `1`, `-1`, etc.      |
 | `flex-basis`     | Sets the initial main size of a flex item before any space distribution by `flex-grow` and `flex-shrink`. | `auto`, `length`, `percentage`                            |
 | `flex-grow`      | Specifies how much a flex item will grow relative to the rest of the flex items.                | Integer values, e.g., `0` (default), `1`, `2`, etc.       |
