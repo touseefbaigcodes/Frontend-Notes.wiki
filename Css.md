@@ -130,7 +130,7 @@ How: It uses a flex container lets us control the layout of its child elements u
 |------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
 | |
 | `align-self`     | Allows an individual flex item align within the flex container.              | `auto`, `flex-start`, `flex-end`, `center`, `baseline`, `stretch` |
-| `order`          | Specifies the order of the flex item within the container.                                      | Integer values, e.g., `0` (default), `1`, `-1`, etc.      |
+| `order`          | Specifies the order of the flex item within the container.                                      | every item has 0 order when we give a item order 1 then it will be at last |
 | `flex-basis`     | Sets the initial main size of a flex item before any space distribution by `flex-grow` and `flex-shrink`. | `auto`, `length`, `percentage`                            |
 | `flex-grow`      | Specifies how much a flex item will grow relative to the rest of the flex items.                | Integer values, e.g., `0` (default), `1`, `2`, etc.       |
 | `flex-shrink`    | Specifies how much a flex item will shrink relative to the rest of the flex items.              | Integer values, e.g., `1` (default), `0`, etc.            |
