@@ -137,88 +137,106 @@ How: It uses a flex container lets us control the layout of its child elements u
 2. **Item Properties**: These are set on the flex items.
 ```html
 <div>
-| Property         | Description                                                                                     | Values                                                    |
-|------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| Property         | Description                                                                      | Values                                         |
+|------------------|----------------------------------------------------------------------------------|------------------------------------------------|
 | |
-| `align-self`     | Allows an individual flex item align within the flex container.              | `auto`, `flex-start`, `flex-end`, `center`, `baseline`, `stretch` |
-| `order`          | Specifies the order of the flex item within the container.                                      | every item has 0 order when we give a item order 1 then it will be at last |
-| `flex-basis`     | Sets the initial main size of a flex item before any space distribution by `flex-grow` and `flex-shrink`. | `auto`, `length`, `percentage`                            |
-| `flex-grow`      | Specifies how much a flex item will grow relative to the rest of the flex items.                | Integer values, e.g., `0` (default), `1`, `2`, etc.       |
-| `flex-shrink`    | Specifies how much a flex item will shrink relative to the rest of the flex items.              | Integer values, e.g., `1` (default), `0`, etc.            |
+| `align-self`     | Allows an individual flex item align within the flex container.                  |auto,flex-start,flex-end,center,baseline,stretch|
+| `order`          | Specifies the order of the flex item within the container.                       |Integer values, e.g., `0` (default), 1,2,3..... |
+| `flex-basis`     | Sets the initial main size of a flex item before any space distribution          | `auto`, `length`, `percentage`                 |
+| `flex-grow`      | Specifies how much a flex item will grow relative to the rest of the flex items  | Integer values, e.g., `0` (default), 1,2,3.....|
+| `flex-shrink`    | Specifies how much a flex item will shrink relative to the rest of the flex items| Integer values, e.g., `0` (default), 1,2,3.....|
 </div>
 ```
 
 **Opacity** 
+```html
+<div>
+| Property           | Description                                    | Values                                                   |
+|--------------------|------------------------------------------------|----------------------------------------------------------|
+| `opacity `         |Determines the transparency level of an element | Range from 0.0 (fully transparent) to 1.0 (fully opaque) | 
+| `line-height`      | Determines the height of a line box.           | `normal`, Number values, Units like `px`, `em`           |
+| `text-align`       | Aligns the inline content, such as text.       | `start`, `end`, `left`, `right`, `center`, `justify`     |
+| `text-decoration`  | Adds decorative lines to text.                 | `none`, `underline`, `overline`, `line-through`          |
+| `text-transform`   | Controls the capitalization of text.           | `capitalize`, `uppercase`, `lowercase`, `none`           |
+| `word-spacing`     | Adjusts the space between words.               | Units like `px`, `em`, `rem`                             |
+| `text-shadow`      | Adds shadow effects to the text.               | `color`, `offset-x`, `offset-y`, `blur-radius`           |
+| `text-wrap`        | *(Non-standard)* Specifies line breaking rules.| `normal`, `none`, `break-word`                           |
+</div>
+```
+```html
+<div>
+| Property            | Description                                                   | Values                                                   |
+|---------------------|---------------------------------------------------------------|----------------------------------------------------------|
+| `background-color`  | Defines the solid background color of an element.             | Any valid color value (HEX, RGB, HSL, color names)       | 
+| `background-image`  | Sets an image or gradient as the element's background.        | `none`, `url(path_to_image)`                             | 
+| `background-position` | Specifies the starting position of the background image.    | `top left`, `center center`, `10px 20px`                 | 
+| `background-repeat` | Determines if/how the background image will repeat.           | `repeat`, `repeat-x`, `repeat-y`, `no-repeat`            |
+| `background-attachment` | Specifies if the background image scrolls with content or remains fixed. | `scroll`, `fixed`, `local`                |
+| `background-size`   | Indicates the size of the background images.                  | `cover`, `contain`, `50% 50%`                            |
+</div>
+```
 
-| Property   | Description                                                      | Values                                   |
-| `opacity `  | Determines the transparency level of an element. | Range from 0.0 (fully transparent) to 1.0 (fully opaque)
--- | -- | --
-
-| `line-height`      | Determines the height of a line box.                                         | `normal`, Number values, Units like `px`, `em`                                          |
-| `text-align`       | Aligns the inline content, such as text.                                     | `start`, `end`, `left`, `right`, `center`, `justify`                                    |                                   
-| `text-decoration`  | Adds decorative lines to text.                                               | `none`, `underline`, `overline`, `line-through`                                         | 
-| `text-transform`   | Controls the capitalization of text.                                         | `capitalize`, `uppercase`, `lowercase`, `none`                                          |
-| `word-spacing`     | Adjusts the space between words.                                             | Units like `px`, `em`, `rem`                                                            |
-| `text-shadow`      | Adds shadow effects to the text.                                             | `color`, `offset-x`, `offset-y`, `blur-radius`                                          | 
-| `text-wrap`        | *(Non-standard)* Specifies line breaking rules.                              | `normal`, `none`, `break-word`                                                          |
-
-| Property            | Description                                                   | Values                                                   | MDN Documentation                                                                                             |
-|---------------------|---------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| `background-color`  | Defines the solid background color of an element.             | Any valid color value (HEX, RGB, HSL, color names)       | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/background-color)                                 |
-| `background-image`  | Sets an image or gradient as the element's background.        | `none`, `url(path_to_image)`                             | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image)                                 |
-| `background-position` | Specifies the starting position of the background image.    | `top left`, `center center`, `10px 20px`                 | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/background-position)                              |
-| `background-repeat` | Determines if/how the background image will repeat.           | `repeat`, `repeat-x`, `repeat-y`, `no-repeat`            | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/background-repeat)                                |
-| `background-attachment` | Specifies if the background image scrolls with content or remains fixed. | `scroll`, `fixed`, `local`              | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/background-attachment)                            |
-| `background-size`   | Indicates the size of the background images.                  | `cover`, `contain`, `50% 50%`                            | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size)                                  |
-
-
-| Property      | Description                                                      | Values                                                                                 | MDN Documentation                                                                                     |
-|---------------|------------------------------------------------------------------|----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| `position`    | Determines the positioning method used for an element.           | `static`, `relative`, `absolute`, `fixed`, `sticky`                                    | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/position)                                  |
-| `float`       | Specifies how an element should float.                           | `none`, `left`, `right`                                                                | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/float)                                     |
-| `clear`       | Sets which sides of an element will not be adjacent to floating elements. | `none`, `left`, `right`, `both`                                                | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/clear)                                     |
-| `display`     | Dictates the display box type of an element.                     | `inline`, `block`, `inline-block`, `table`, `table-row`, `table-cell`, `none`          | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/display)                                   |
-| `visibility`  | Defines if an element is visible.                                | `visible`, `hidden`, `collapse`                                                       | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/visibility)                                |
-| `overflow`    | Controls what happens to content that overflows its box.         | `visible`, `hidden`, `scroll`, `auto`                                                 | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)                                  |
+```html
+<div>
+| Property      | Description                                                      | Values                                                          |
+|---------------|------------------------------------------------------------------|-----------------------------------------------------------------|
+| `position`    | Determines the positioning method used for an element.           | `static`, `relative`, `absolute`, `fixed`, `sticky`             |
+| `float`       | Specifies how an element should float.                           | `none`, `left`, `right`                                         |
+| `clear`       | Sets which sides of an element will not be adjacent to floating elements. | `none`, `left`, `right`, `both`                        |
+| `display`     | Dictates the display box type of an element.                     | `inline`, `block`, `inline-block`, `table`, `table-row`, `table-|
+| `visibility`  | Defines if an element is visible.                                | `visible`, `hidden`, `collapse`                                 |
+| `overflow`    | Controls what happens to content that overflows its box.         | `visible`, `hidden`, `scroll`, `auto`                           |
+</div>
+```
 
 - Gradients allow for **smooth transitions** between multiple colors, enhancing visual appeal. CSS provides options for both linear gradients, where colors shift side-by-side, and radial gradients, where colors transition in a circular pattern, enabling diverse styling possibilities.
 
 Position Property:
-
+```html
+<div>
 | Position Value | Description                                                                                                                   |
 |----------------|-------------------------------------------------------------------------------------------------------------------------------|
 | `Static`       | The default position. Elements are ordered as they appear in the HTML document.                                               |
 | `Relative`     | Elements are positioned relative to their normal position but do not affect the position of adjacent elements.                |
-| `Absolute`     | Elements are positioned relative to their closest positioned ancestor. If none exists, it is relative to the initial container. |
+| `Absolute`     | Elements are positioned relative to their closest positioned ancestor. If none exists, it is relative to the initial container|
 | `Fixed`        | Positioned relative to the viewport, so the element stays fixed even during scrolling.                                        |
 | `Sticky`       | A hybrid of relative and fixed. The element behaves as relative until a given scroll point, after which it acts as fixed.     |
+</div>
+```
 
 Display Property:
-
-| Display Value   | Description                                                                                                                                                           |
-|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `Inline`        | Elements are in line with adjacent elements. Respects left/right margins and padding, but not top/bottom. Width and height cannot be set.                             |
-| `Block`         | Elements form a block, breaking onto a new line. They respect all margins and padding and occupy the full width by default.                                           |
-| `Inline-block`  | Elements are inline but can have properties like block elements, such as width and height. Useful for buttons or items in a horizontal navigation.                    |
+```html
+<div>
+| Display Value   | Description                                                                                                                             |
+|-----------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| `Inline`        | Elements are in line with adjacent elements. Respects left/right margins and padding, but not top/bottom. Width and height cannot be set.|
+| `Block`         | Elements form a block, breaking onto a new line. They respect all margins and padding and occupy the full width by default.              |
+| `Inline-block`  | Elements are inline but can have properties like block elements, such as width and height.                                               |
+</div>
+```
 
 #### Animations
 
 CSS animations allow elements to transition between styles over a set duration and through specified keyframes. This means an element can smoothly shift from one style to another over a given time period.
 
 Core Animation Properties
+```html
+<div>
+| Property                    | Description                                               | Values                                                |
+|-----------------------------|-----------------------------------------------------------|-------------------------------------------------      |
+| `animation`                 | Shorthand to set multiple animation properties at once.   | animation-name/duration/timing-function/delay/        | 
+|                                                                                         |iteration-count/direction/fill-mode/play-state         |
 
-| Property                  | Description                                                             | Values                                                                                               | MDN Documentation                                                                                             |
-|---------------------------|-------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| `animation`               | Shorthand to set multiple animation properties at once.                | `animation-name`, `animation-duration`, `animation-timing-function`, `animation-delay`, `animation-iteration-count`, `animation-direction`, `animation-fill-mode`, `animation-play-state` | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation)                                         |
-| `animation-name`          | Names the animation for reference.                                      | `string` (name of the keyframes)                                                                     | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)                                   |
-| `animation-duration`      | Specifies how long the animation takes for a single cycle.              | `time` (e.g., `2s`, `200ms`)                                                                         | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)                               |
-| `animation-timing-function` | Describes the pacing of the animation.                                | `linear`, `ease`, `ease-in`, `ease-out`, `ease-in-out`                                               | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)                        |
-| `animation-delay`         | Sets a delay before the animation starts.                               | `time`                                                                                               | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)                                  |
-| `animation-iteration-count` | Dictates how many times the animation plays.                          | `number` or `infinite`                                                                               | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)                        |
-| `animation-direction`     | Determines the direction of the animation.                              | `normal`, `reverse`, `alternate`, `alternate-reverse`                                                | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)                              |
-| `animation-fill-mode`     | Defines what values are applied before/after the animation.             | `none`, `forwards`, `backwards`, `both`                                                              | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode)                              |
-| `animation-play-state`    | Determines whether the animation is running or paused.                  | `running`, `paused`                                                                                  | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)                             |
-
+| `animation-name`            | Names the animation for reference.                        | `string` (name of the keyframes)                      |
+| `animation-duration`        | Specifies how long the animation takes for a single cycle.| `time` (e.g., `2s`, `200ms`)                          |
+| `animation-timing-function` | Describes the pacing of the animation.                    | `linear`, `ease`, `ease-in`, `ease-out`, `ease-in-out`|
+| `animation-delay`           | Sets a delay before the animation starts.                 | `time`                                                |
+| `animation-iteration-count` | Dictates how many times the animation plays.              | `number` or `infinite`                                |
+| `animation-direction`       | Determines the direction of the animation.                | `normal`, `reverse`, `alternate`, `alternate-reverse` |
+| `animation-fill-mode`       | Defines what values are applied before/after the animation| `none`, `forwards`, `backwards`, `both`               |
+| `animation-play-state`      | Determines whether the animation is running or paused.    | `running`, `paused`                                   |
+</div>
+```
 HTML:
 
 ```html
@@ -283,16 +301,22 @@ This CSS rule applies the slideIn animation to the element over a 2-second durat
 #### 2D/3D Transform
 
 In modern web design, the ability to animate and transform elements has become a staple. CSS offers a powerful suite of properties to apply 2D and 3D transformations to elements, granting designers and developers the capacity to change an element's position, size, and orientation in creative ways.
-
-| Property              | Description                                                                          | Values                                                                                       | MDN Documentation                                                                                               |
-|-----------------------|--------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
-| `transform`           | Applies a 2D or 3D transformation to an element.                                     | `none`, `matrix`, `translate`, `translateX`, `translateY`, `scale`, `rotate`, `skew`, `perspective`, and 3D variants such as `translate3d`, `rotate3d`, etc.  | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)                                          |
-| `transform-origin`    | Defines the point around which a transformation is applied.                          | `origin-x origin-y origin-z` (e.g., `50% 50%` or `center center`)                             | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-origin)                                   |
-| `transform-style`     | Specifies how nested elements are rendered in 3D space.                              | `flat`, `preserve-3d`                                                                        | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transform-style)                                    |
-| `perspective`         | Determines the distance between the viewer and the z=0 plane, affecting 3D transformations. | `length` (e.g., `1000px`)                                                                     | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/perspective)                                        |
-| `perspective-origin`  | Establishes the origin for the perspective property.                                 | `length` or percentage (e.g., `50% 50%`)                                                     | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/perspective-origin)                                 |
-| `backface-visibility` | Defines whether the back face of an element is visible when turned towards the viewer.| `visible`, `hidden`                                                                          | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/backface-visibility)                               |
-
+```html
+<div>
+| Property      | Description                                          | Example Values                                             |
+|---------------|------------------------------------------------------|------------------------------------------------------------|
+| translate     | Moves an element along the X and/or Y axis           | translate(50px, 100px), translateX(10%), translateY(-20px) |
+| scale         | Resizes the element (width and height)               | scale(1.2), scaleX(2), scaleY(0.5)                         |
+| rotate        | Rotates the element around a point (default center)  | rotate(45deg), rotate(-90deg)                              |
+| skew          | Skews the element along X and/or Y axis              | skew(30deg, 10deg), skewX(20deg)                           |
+| matrix        | Applies a 2D transformation matrix                   | matrix(a, b, c, d, e, f)                                   |
+| perspective   | Adds perspective depth to a 3D transform             | perspective(500px)                                         |
+| rotate3d      | Rotates around a given 3D vector                     | rotate3d(1, 1, 0, 45deg)                                   |
+| scale3d       | Scales in 3D along X, Y, and Z                       | scale3d(1, 2, 1)                                           |
+| translate3d   | Translates in 3D space                               | translate3d(100px, 50px, 200px)                            |
+| skewX / skewY | Skews element on X or Y axis individually            | skewX(15deg), skewY(10deg)                                 |                  
+</div>
+```
 HTML:
 
 ```html
@@ -329,15 +353,18 @@ Additional Insights:
 #### Transition
 
 Transitions in CSS provide a way to control animation speed when changing CSS properties. Instead of having property changes take effect instantly, you can cause the changes to take place over a period of time. This makes for a smoother visual experience and can add a touch of dynamism to web designs.
-
-| Property                | Description                                                                        | Values                                                                                                    | MDN Documentation                                                                                             |
-|-------------------------|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| `transition`            | Shorthand for setting multiple transition properties at once.                      | `[ transition-property, transition-duration, transition-timing-function, transition-delay ]`              | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transition)                                        |
-| `transition-property`   | Specifies the CSS property to which the transition is applied.                     | `none`, `all`, Specific property names (e.g., `opacity`, `transform`)                                     | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-property)                               |
-| `transition-duration`   | Defines the duration of the transition effect.                                     | `time` (e.g., `0.5s`, `300ms`)                                                                            | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-duration)                              |
-| `transition-timing-function` | Describes how intermediate values are calculated during a transition.         | `linear`, `ease`, `ease-in`, `ease-out`, `ease-in-out`, cubic-bezier values                               | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-timing-function)                       |
-| `transition-delay`      | Specifies a delay before the transition starts.                                    | `time` (e.g., `0.2s`)                                                                                     | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-delay)                                 |
-
+```html
+<div>
+| Property                | Description                                                                        | Values                                    |
+|-------------------------|------------------------------------------------------------------------------------|--------------------------------------     |
+| `transition`            | Shorthand                                  |transition-property,transition-duration,transition-timing-function,transition-delay| 
+| `transition-property`   | Specifies the CSS property to which the transition is applied.  |none, all, Specific property names(e.g.,`opacity`,`transform`)| 
+| `transition-duration`   | Defines the duration of the transition effect.                            | `time` (e.g., `0.5s`, `300ms`)                     |
+| `transition-timing-function` | Describes how intermediate values are calculated during a transition.| `linear`, `ease`, `ease-in`, `ease-out`            |
+                                                                                                      |, `ease-in-out`, cubic-bezier values                |
+| `transition-delay`      | Specifies a delay before the transition starts.                           | `time` (e.g., `0.2s`)                              |
+</div>
+```
 HTML:
 
 ```html
@@ -428,30 +455,3 @@ CSS:
 <p align="center">
   <img src="https://user-images.githubusercontent.com/37275728/185173675-ced1fce4-8ab2-4b11-8672-e75ec79f0663.gif" width=400 />
 </p>
-
-
-| Rule       | Description                                   | Usage Examples                                                                                         | MDN Documentation                                                                                     |
-|------------|-----------------------------------------------|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| `@media`   | The heart of media queries in CSS. It allows for styles to be applied based on specific conditions, such as screen size or orientation. | `screen`, `print`, `all`, `min-width`, `max-width`, `orientation: portrait`, `orientation: landscape` | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/@media)                                    |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
