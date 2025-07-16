@@ -34,22 +34,24 @@ border: 1px solid black;
 }
 ```
 7. Pseudo-selectors/pseudo-classes:  allow us to style elements based on their certain state.
-
-| Pseudo-Class          | Description                                                                     | MDN Documentation                                                                                  |
-|-----------------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| `:active`             | Targets elements currently being activated by the user (e.g., clicked links).   | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)                               |
-| `:focus`              | Highlights the currently focused element, commonly used with form fields.       | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:focus)                                |
-| `:hover`              | Styles an element when a user hovers over it with their cursor.                 | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover)                                |
-| `:link`               | Targets hyperlinks that haven't been visited by the user.                       | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:link)                                 |
-| `:visited`            | Selects links that have been visited by the user.                               | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:visited)                              |
-| `:checked`            | Targets checked elements like radio buttons or checkboxes.                      | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:checked)                              |
-| `:first-child`        | Targets the first child element inside a parent element.                        | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:first-child)                          |
-| `:last-child`         | Selects the last child element within a parent.                                 | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:last-child)                           |
-| `:nth-child(n)`       | Styles elements based on their position within a parent element.                | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-child)                            |
-| `:disabled`           | Targets disabled form controls.                                                | [MDN Docs for `:disabled`](https://developer.mozilla.org/en-US/docs/Web/CSS/:disabled)             |
-| `:enabled`            | Targets enabled form controls.                                                 | [MDN Docs for `:enabled`](https://developer.mozilla.org/en-US/docs/Web/CSS/:enabled)               |
-| `:not(selector)`      | Selects elements that do not match a specified selector.                        | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/:not)                                  |
-
+```html
+<div>
+| Pseudo-Class          | Description                                                                    
+|-----------------------|---------------------------------------------------------------------------------|
+| `:active`             | Targets elements currently being activated by the user (e.g., clicked links).   | 
+| `:focus`              | Highlights the currently focused element, commonly used with form fields.       |
+| `:hover`              | Styles an element when a user hovers over it with their cursor.                 | 
+| `:link`               | Targets hyperlinks that haven't been visited by the user.                       | 
+| `:visited`            | Selects links that have been visited by the user.                               | 
+| `:checked`            | Targets checked elements like radio buttons or checkboxes.                      |
+| `:first-child`        | Targets the first child element inside a parent element.                        | 
+| `:last-child`         | Selects the last child element within a parent.                                 |
+| `:nth-child(n)`       | Styles elements based on their position within a parent element.                | 
+| `:disabled`           | Targets disabled form controls.                                                 |
+| `:enabled`            | Targets enabled form controls.                                                  | 
+| `:not(selector)`      | Selects elements that do not match a specified selector.                        | 
+<div>
+```
 >### Pseudo-elements in CSS
 Allows to style certain parts of a document, or to virtually insert content into the document, without altering the actual HTML structure.
 
@@ -78,13 +80,16 @@ Allows to style certain parts of a document, or to virtually insert content into
 }
 
 ```
-| Pseudo-Element      | Description                                                                        | MDN Documentation                                                                                   |
-|---------------------|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
-| `::before`          | Inserts virtual content before an element's actual content. Typically used with the `content` property. | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/::before)                               |
-| `::after`           | Inserts virtual content after an element's content. Often used with the `content` property. | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/::after)                                |
-| `::first-letter`    | Targets the first letter of block-level elements, useful for drop cap styling.     | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/::first-letter)                         |
-| `::first-line`      | Applies styles to the first line of text within block-level elements.              | [MDN Docs](https://developer.mozilla.org/en-US/docs/Web/CSS/::first-line)                           |
-
+```html
+<div>
+| Pseudo-Element      | Description                                                                                             |
+|---------------------|------------------------------------------------------------------------------------                     |
+| `::before`          | Inserts virtual content before an element's actual content. Typically used with the `content` property. | 
+| `::after`           | Inserts virtual content after an element's content. Often used with the `content` property.             | 
+| `::first-letter`    | Targets the first letter of block-level elements, useful for drop cap styling.                          | 
+| `::first-line`      | Applies styles to the first line of text within block-level elements.                                   | 
+<div>
+```
 >### Box Model
 Describes the structure of the element on the webpage. It consists 4 components including
 1. Content : it is actual content of a element.
@@ -100,15 +105,20 @@ Technique used to create flexible and responsive designs by aligning and distrib
 How: It uses a flex container lets us control the layout of its child elements using properties like justify-content, align-items, and flex-direction
 
 1. **Container Properties**: These are set on the flex container.
+```html
+<div>
+| Property      | Description                                                                                | Values                                  |
+|---------------|--------------------------------------------------------------------------------------------|-----------------------------------------|
+|display        |Initiates the flex context, allowing use of Flexbox properties.                             |flex, inline-flex|
+|flex-direction |Defines the direction of the main axis, controlling the flow of flex items.                 |row, row-reverse, column, column-reverse |
+|flex-wrap      |Determines whether flex items should wrap onto multiple lines when there isn’t enough space.|nowrap, wrap, wrap-reverse|
+|justify-content|Aligns items along the main axis within the container.                                      |flex-start/end, center, space-between/around/evenly|
+|align-items    |Aligns items along the cross axis within the container.                                     |flex-start/end, center, baseline, stretch|
+|align-content  |Aligns lines of flex items when there is extra space on the cross axis.                     |flex-start/end, center, space-between/around/evenly|
 
-| Property           | Description                                                                                              | Values                                                                            |
-|--------------------|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
-| `display`          | Initiates the flex context, allowing use of Flexbox properties.                                          | `flex`, `inline-flex`                                                             |
-| `flex-direction`   | Defines the direction of the main axis, controlling the flow of flex items.                              | `row`, `row-reverse`, `column`, `column-reverse`                                  |
-| `flex-wrap`        | Determines whether flex items should wrap onto multiple lines when there isn’t enough space.             | `nowrap`, `wrap`, `wrap-reverse`                                                  |
-| `justify-content`  | Aligns items along the main axis within the container.                                                   | `flex-start`, `flex-end`, `center`, `space-between`, `space-around`, `space-evenly` |
-| `align-items`      | Aligns items along the cross axis within the container.                                                  | `flex-start`, `flex-end`, `center`, `baseline`, `stretch`                         |
-| `align-content`    | Aligns lines of flex items when there is extra space on the cross axis.   | `flex-start`, `flex-end`, `center`, `space-between`, `space-around`, `space-evenly` |
+</div>
+```
+
 ```html
 <div>
 .container {
@@ -125,7 +135,8 @@ How: It uses a flex container lets us control the layout of its child elements u
 ![Image](https://github.com/user-attachments/assets/592ada0a-f762-4236-8c21-de6c16da19ed) ![Image](https://github.com/user-attachments/assets/d6aa24f1-880e-44e0-922a-49b37e12d56d)
 
 2. **Item Properties**: These are set on the flex items.
-
+```html
+<div>
 | Property         | Description                                                                                     | Values                                                    |
 |------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
 | |
@@ -134,8 +145,8 @@ How: It uses a flex container lets us control the layout of its child elements u
 | `flex-basis`     | Sets the initial main size of a flex item before any space distribution by `flex-grow` and `flex-shrink`. | `auto`, `length`, `percentage`                            |
 | `flex-grow`      | Specifies how much a flex item will grow relative to the rest of the flex items.                | Integer values, e.g., `0` (default), `1`, `2`, etc.       |
 | `flex-shrink`    | Specifies how much a flex item will shrink relative to the rest of the flex items.              | Integer values, e.g., `1` (default), `0`, etc.            |
-
-
+</div>
+```
 
 **Opacity** 
 
