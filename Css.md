@@ -194,30 +194,36 @@ How: It uses a flex container lets us control the layout of its child elements u
 Position Property:
 ```html
 <div>
-| Position Value | Description                                                                                                                   |
-|----------------|-------------------------------------------------------------------------------------------------------------------------------|
-| `Static`       | The default position. Elements are ordered as they appear in the HTML document.                                               |
-| `Relative`     | Elements are positioned relative to their normal position but do not affect the position of adjacent elements.                |
-| `Absolute`     | Elements are positioned relative to their closest positioned ancestor. If none exists, it is relative to the initial container|
-| `Fixed`        | Positioned relative to the viewport, so the element stays fixed even during scrolling.                                        |
-| `Sticky`       | A hybrid of relative and fixed. The element behaves as relative until a given scroll point, after which it acts as fixed.     |
+| Position Value | Description                                                                                                                           |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------        |
+| `Static`       | The default position. Elements are ordered as they appear in the HTML document.                                                       |
+| `Relative`     | Elements are positioned relative to their normal position, original position reserved.                                                |
+| `Absolute`     | Elements are positioned relative to their closest positioned ancestor. Original position is not reserved                              |
+| `Fixed`        | Stick to the screen (viewport), even when scrolling.                                                                                  |
+| `Sticky`       | The element scrolls like normal at first, but when it reaches a certain position it sticks and stays fixed in place until its parent ends.|
 </div>
 ```
+An absolutely positioned element is placed relative to its nearest positioned ancestor (an element with position: relative, absolute, fixed, or sticky). But if no such ancestor exists, and an ancestor has transform, filter, or perspective, then it will be positioned relative to that ancestor, even if it doesn't have any position set.
 
 Display Property:
 ```html
 <div>
-| Display Value   | Description                                                                                                                             |
-|-----------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| `Inline`        | Elements are in line with adjacent elements. Respects left/right margins and padding, but not top/bottom. Width and height cannot be set.|
-| `Block`         | Elements form a block, breaking onto a new line. They respect all margins and padding and occupy the full width by default.              |
-| `Inline-block`  | Elements are inline but can have properties like block elements, such as width and height.                                               |
+| Display Value      | Description                                                                                                                              |
+|--------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| `Inline`           |Inline elements take up only as much width as their content needs. Cannot set width or height on them — those properties are ignored      |
+| `Block`            |Block elements always start on a new line and takes up the full width of their parent by default.                                         |
+| `Inline-block`     |Element behaves like both inline and block elements — it does not start on a new line, but you can set its width and height.              | 
+
+|box-sizing:border-box  |Width = content + padding + border (all included in the specified width). if w=100px, p=10px, b=10px then 'w' of the                   |
+|                       |content will be 60px and p and b remains same                                                                                               |
+| content-box (default) |Width = content only. Padding and border are added on top.                                                                             | 
 </div>
 ```
 
 #### Animations
 
-CSS animations allow elements to transition between styles over a set duration and through specified keyframes. This means an element can smoothly shift from one style to another over a given time period.
+CSS animations allows you to smoothly change CSS properties over time — like movement, color change ect.
+@keyframes : defines what changes and when.
 
 Core Animation Properties
 ```html
