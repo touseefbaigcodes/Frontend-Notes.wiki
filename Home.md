@@ -24,10 +24,11 @@ is the root element of an HTML document and it has a lang attribute that sets la
  section of an HTML document contains meta, link and title tags.
 
 >### `<meta charset="UTF-8" />`:
-Mata tags describes information about the web page, such as: Its character encoding.
-
+specify the character encoding of the document. Character encoding is a system that maps characters (letters, numbers, symbols, emojis, etc.) to binary values (0s and 1s) so that computers can store and transmit text. Using UTF-8 supports almost all characters and symbols from different languages. This ensures that your webpage text (including special symbols, emojis, and non-English characters) is displayed correctly. 
+ 
 >### `<meta name="viewport" content="width=device-width, initial-scale=1.0">`: 
-responsiveness on different devices, author ect.
+1. name="viewport" → Tells the browser how to control the page’s dimensions and scaling.
+2. content="..." → The actual rules for the viewport. width=device-width: Sets the page width equal to the screen/device width (phone, tablet, laptop, etc.). initial-scale=1.0 : Sets the zoom level when the page first loads.
 	
 The `<title>` tag specifies the name of the document.
 
@@ -35,17 +36,17 @@ The `<body>` tag is the main container for all visible content on the page.
 
 **Open Tag:** Tag consist of element name and enclosed in angle brackets such as `<a>`, `<p>`.. defines beginning of the element
 
-**Close Tag:** specifies the end of the element `</a>`, `</dev>`..
+**Close Tag:** specifies the end of the element `</a>`, `</div>`..
 
 **Void/Self-closing Tag:** Does not have closing tag and content such as `<img>`, `<br>`, `<input>`, `<hr>`, `<link>`, `<meta>`.
 
->### Dev tag:
+>### Div tag:
 The div stands for "division," is a block-level container that groups other HTML elements together to keep things organized on a webpage.
 It is not semantic because it doesn't specify the type of context in it.
 
 >### Inline vs Block Elements Comparison
 
-1. Inline elements are the element that takes only as much width as their content requires and do not start on next line.
+1. Inline Elements that take width equal to their content and do not start on a new line.
 2. Block elements take the full width available and always start on a new line.
 
 ![Image](https://github.com/user-attachments/assets/e3d320f6-ddd5-4847-98d2-b305c49d96da)
