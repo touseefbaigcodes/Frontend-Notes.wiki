@@ -16,8 +16,19 @@ It defines how the html elements should be displayed on the screens. It controls
     font-family: Arial, sans-serif;
 }
 </head>
+```
+#Css Variables: reusable values defined with a --name that can be used throughout CSS using var(--name), making styles easier to manage, update, and maintain.
+```css
+:root {
+  --main-color: blue;   /* variable definition */
+}
+
+p {
+  color: var(--main-color); /* variable usage */
+}
 
 ```
+
 2. Element (or Type) Selector: Targets all instances of a specific element type.
 3. ID Selector: Targets a specific element based on its id attribute. 
 4. Class Selector: Targets elements based on their class attribute. 
@@ -182,7 +193,7 @@ How: It uses a flex container lets us control the layout of its child elements u
 |---------------|------------------------------------------------------------------|-----------------------------------------------------------------|
 | `position`    | Determines the positioning method used for an element.           | `static`, `relative`, `absolute`, `fixed`, `sticky`             |
 | `float`       | Specifies how an element should float.                           | `none`, `left`, `right`                                         |
-| `clear`       | Sets which sides of an element will not be adjacent to floating elements. | `none`, `left`, `right`, `both`                        |
+| `clear`       | Decides whether to float a element on its both sides.            | `none`, `left`, `right`, `both`                        |
 | `display`     | Dictates the display box type of an element.                     | `inline`, `block`, `inline-block`, `table`, `table-row`, `table-|
 | `visibility`  | Defines if an element is visible.                                | `visible`, `hidden`, `collapse`                                 |
 | `overflow`    | Controls what happens to content that overflows its box.         | `visible`, `hidden`, `scroll`, `auto`                           |
