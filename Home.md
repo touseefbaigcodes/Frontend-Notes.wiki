@@ -9,6 +9,17 @@ Defines the structure and content of a web page.
 >### Attributes: 
 provide additional information about elements. For example, an <img> tag uses the src attribute to specify the image source.
 
+font-family: "Arial", "Helvetica", sans-serif;
+font-weight: 20px : Controls thickness
+font-style: italic 
+font-size:20px
+font-spacing: 2px (letter spacing)
+
+>### Iframes: It allows us to present a web page within the same web page.
+```html
+<iframe src=”www.tutorialbrain.com” width=”200″ height=”150″></iframe>
+```
+
 >### Semantic element:
 `<header>`, `<footer>`, `<article>`, `<section>`, `<aside>` and `<nav>` provides the additional information about the structure and content of the web page enhancing both accessibility and SEO.
 
