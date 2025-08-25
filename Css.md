@@ -412,22 +412,47 @@ Additional Insights:
 
 Responsive design ensures that websites adapt and render optimally across a variety of devices. It aims to offer a consistent user experience from the smallest mobile device to the largest desktop monitor.
 
-#### Responsive Grid vs. Fluid Grid
+#### CSS Grid System : A 2D layout system, more powerful than Flexbox, that creates layouts with rows and columns.
 
-- A responsive grid uses a **fixed** grid system, commonly based on a 12-column layout, with specific breakpoints in pixels to accommodate different screen sizes. At these breakpoints, the design may shift to a new column arrangement or selectively hide or show certain elements for optimal display.
-- Fluid grids offer **greater flexibility** than responsive grids by using percentages to define element widths. This approach allows elements to continuously adjust in size relative to their parent container, enabling them to expand and contract smoothly as the viewport changes.
+```css
 
-Recommended Number of Columns:
+        .container{
+            display: grid;
+    
+            grid-template-rows: 100px 150px 200px;
+           grid-template-columns: 100px 150px 200px;
 
-| Device Type | Number of Columns |
-|-------------|--------------------|
-| Desktop     | 12 columns         |
-| Tablet      | 8 columns          |
-| Mobile      | 4 columns          |
+            grid-template-rows: 100px auto 200px;
+             grid-template-columns: 100px 150px auto;
+    
+               grid-template-rows: 100px 3fr 2fr;
+              grid-template-columns: 1fr 200px 3fr;
 
-#### Mobile First Design
+              /* minmax function works only works "grid-template-columns" property with fr units. it won't work on normal units like px, em, pc ect. */
+              grid-template-columns: 1fr minmax(100px, 200px) 1fr;
+    
+            grid-template-rows: repeat(3, 100px); 
+            grid-template-columns: repeat(2, 100px);
 
-Adopting a **Mobile First** design strategy means building the initial design for the smallest screens (mobile devices) and then progressively enhancing the design for larger screens. This methodology ensures that mobile users receive only the essential features and content, helping improve performance and user experience on slower networks.
+            grid-template-columns: repeat(auto-fit, 300px);
+            
+             grid-template-areas: 
+            'navbar navbar navbar'
+            'section section section'
+            'footer footer footer';
+
+
+            /* grid-gap: (row) (column); to give row and column gap  */
+            grid-gap: 2rem 1rem;
+            height: 1000px;
+            border: 2px solid red;
+        }
+    
+        .item{
+            border: solid black;
+            background-color: #643838;
+        }
+```
 
 #### Media Queries
 
@@ -444,18 +469,41 @@ HTML:
 CSS:
 
 ```css
-#button {
+1. #button {
   background-color: #3D9970;
   width: 100px;
   height: 100px;
   text-align: center;
 }
 
-@media screen and (max-width: 600px) {
+@media(max-width: 600px) {
   #button {
 	background-color: #FF4136;
   }
 }
+
+2. /* Extra small phones (portrait) */
+@media (max-width: 480px) {
+  /* Styles for very small phones */
+}
+
+/* Small phones */
+@media (max-width: 600px) {
+  /* Styles for small to medium phones */
+}
+/* Tablets (portrait) */
+@media (min-width: 601px) and (max-width: 768px) {
+  /* Styles for portrait tablets */
+}
+/* Small laptops */
+@media (min-width: 1025px) and (max-width: 1280px) {
+  /* Styles for small laptops */
+}
+/* Desktops */
+@media (min-width: 1281px) {
+  /* Styles for large desktops */
+}
+
 ```
 
 <p align="center">
