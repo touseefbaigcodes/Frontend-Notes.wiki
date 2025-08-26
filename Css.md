@@ -110,10 +110,12 @@ Describes the structure of the element on the webpage. It consists 4 components 
 
 Margin is the space outside an element’s border. It is used to create space between elements on a web page.
 
->### Felxbox
+>### Flexbox
 Technique used to create flexible and responsive designs by aligning and distributing space among elements without using floats or positioning.
 
 How: It uses a flex container lets us control the layout of its child elements using properties like justify-content, align-items, and flex-direction
+
+It is 1D because at a time we can align items either in rows or columns.
 
 1. **Container Properties**: These are set on the flex container.
 ```html
